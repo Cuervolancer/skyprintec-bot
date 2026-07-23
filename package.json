@@ -1,0 +1,14 @@
+{
+  "name": "skyprintec-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Servidor webhook que conecta Meta WhatsApp Cloud API con Claude (Anthropic) para el asistente de Skyprintec",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  }
+}
